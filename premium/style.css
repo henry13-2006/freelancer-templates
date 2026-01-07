@@ -1,0 +1,312 @@
+/* Premium Version - Advanced Styling with Gradients */
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --accent-color: #28a745;
+    --bg-light: #f8f9fa;
+    --bg-dark: #343a40;
+    --text-light: #333;
+    --text-dark: #fff;
+}
+
+.dark-mode body,
+.dark-mode section,
+.dark-mode footer,
+.dark-mode h2,
+.dark-mode p,
+.dark-mode .service-item,
+.dark-mode .portfolio-item,
+.dark-mode .exp-item,
+.dark-mode .price-item,
+.dark-mode .testimonial-item,
+.dark-mode .blog-post {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+.dark-mode .testimonial-item {
+    background: rgba(0,0,0,0.5) !important;
+}
+
+.dark-mode .service-item,
+.dark-mode .portfolio-item,
+.dark-mode .exp-item,
+.dark-mode .price-item,
+.dark-mode .testimonial-item,
+.dark-mode .blog-post {
+    background: white !important;
+    color: black !important;
+    box-shadow: 0 15px 40px rgba(255,255,255,0.2) !important;
+    border: 2px solid rgba(255,255,255,0.1) !important;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-light);
+    background: linear-gradient(135deg, var(--bg-light) 0%, #e9ecef 100%);
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    color: white;
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+#hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.1);
+    z-index: 1;
+}
+
+#hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+#hero h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+#hero p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+#dark-mode-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#dark-mode-toggle:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.1);
+}
+
+#hero .container {
+    position: relative;
+}
+
+section {
+    padding: 80px 0;
+    background: white;
+}
+
+section:nth-child(even) {
+    background: #f8f9fa;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 3rem;
+}
+
+/* Experience Section Styles */
+#experience {
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-light) 100%);
+    color: white;
+}
+
+/* Card Styles for Services, Portfolio, Experience, Pricing, Testimonials, Blog */
+.service-item, .portfolio-item, .exp-item, .price-item, .testimonial-item, .blog-post {
+    margin-bottom: 40px;
+    text-align: center;
+    background: white;
+    color: var(--text-light);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    border: 2px solid rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s, color 0.3s;
+}
+
+.service-item:hover, .portfolio-item:hover, .exp-item:hover, .price-item:hover, .testimonial-item:hover, .blog-post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Portfolio Media Styles */
+.portfolio-item img, .portfolio-item video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Skills Section Styles */
+#skills ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#skills li {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Testimonials Section Styles */
+#testimonials {
+    background: white;
+    color: var(--text-light);
+}
+
+.testimonial-item {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* Newsletter Section Styles */
+#newsletter {
+    background: #2c2c2c;
+    color: white;
+    padding: 120px 0;
+    margin: 60px 0;
+    text-align: center;
+}
+
+#newsletter form {
+    text-align: center;
+}
+
+#newsletter input {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    width: 300px;
+    max-width: 90%;
+}
+
+#newsletter button {
+    padding: 15px 30px;
+    background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Contact Section Styles */
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#contact input, #contact textarea, #contact button {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+#contact input, #contact textarea {
+    background: white;
+    border: 2px solid #ddd;
+}
+
+#contact button {
+    background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#contact button:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: var(--bg-dark);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.social-links a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+    #hero p {
+        font-size: 1.2rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    #skills ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
